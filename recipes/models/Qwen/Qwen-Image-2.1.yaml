@@ -12,9 +12,7 @@ meta:
     - Qwen/Qwen-Image
   hardware:
     gb300: verified
-    bw1100_144gb: supported
-  supported_variants:
-    bw1100_144gb: [fp8_hcu]
+    bw1100_144gb: verified
   default_variant:
     bw1100_144gb: fp8_hcu
   default_hardware: gb300
